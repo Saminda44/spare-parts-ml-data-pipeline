@@ -1,0 +1,11 @@
+{
+  "current stock": "<google-drive-folder-id>",
+  "dealers": "<google-drive-folder-id>",
+  "on orders": "<google-drive-folder-id>",
+  "pdf_catalogues": "<google-drive-folder-id>",
+  "spare-parts orders": "<google-drive-folder-id>",
+  "spare-parts sales": "<google-drive-folder-id>",
+  "supersession": "<google-drive-folder-id>",
+  "uio": "<google-drive-folder-id>",
+  "unit sales": "<google-drive-folder-id>"
+}

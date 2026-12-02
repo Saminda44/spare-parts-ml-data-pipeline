@@ -1,0 +1,4 @@
+config/gdrive_folders.json
+*.xlsx
+*.csv
+.DS_Store
