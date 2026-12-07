@@ -1,5 +1,7 @@
 # Spare Parts — Medallion Data Pipeline
 
+[![CI](https://github.com/Saminda44/spare-parts-ml-data-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/Saminda44/spare-parts-ml-data-pipeline/actions/workflows/ci.yml) ![Python 3.12](https://img.shields.io/badge/python-3.12-blue) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Part of Spare Parts AI](https://img.shields.io/badge/portfolio-Spare%20Parts%20AI-17314f)](https://github.com/Saminda44/spare-parts-ai)
+
 A Databricks pipeline that turns raw SAP ERP extracts for a motorcycle spare-parts
 distributor into **bronze, silver and gold** Delta tables, ready for analytics,
 dashboards and machine-learning training. A quality layer then checks the gold tables,
