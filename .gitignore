@@ -2,3 +2,12 @@ config/gdrive_folders.json
 *.xlsx
 *.csv
 .DS_Store
+
+# local runs
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+gold_out/
+gold_demo/
+*.parquet
